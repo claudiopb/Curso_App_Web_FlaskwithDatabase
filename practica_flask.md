@@ -78,9 +78,20 @@ python -m flask run
 
 <img src="/image/ejecucion_apppy.png" alt="Logo del proyecto" width="600"/>
 
-podemos darnos cuenta que para ejecutar la aplicacion es necesario tumbar y levantar el servidor de flask par que se visua
+Podemos darnos cuenta de que, si modificamos el código, no podemos ver los cambios. Esto se resuelve con esta línea de código: app.run(debug=True), que va hasta el final dentro de if __name__ == '__main__':. Sin embargo, si estamos trabajando en un entorno virtual, a veces no funciona, por lo que tenemos que activar el modo debug en on.
 
-Paso 1: El archivo principal (app.py)
+## Para ejecutar tu aplicación de Flask desde aquí
+
+Como ya estás dentro de la carpeta del proyecto y con .venv activo, puedes correr directamente:
+
+```sh
+python -m flask run --debug
+```
+
+> Verificación: Flask iniciará el servidor local (por lo general en `http://127.0.0.1:5000` y mostrará Debug mode: on.
+
+
+## Paso 1: El archivo principal (app.py)
 
 Este archivo contiene las rutas web y la lógica para conectarnos a ambas bases de datos simultáneamente.
 
